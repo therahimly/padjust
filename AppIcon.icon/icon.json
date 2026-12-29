@@ -1,0 +1,77 @@
+{
+ "fill": {
+  "linear-gradient": [
+   "display-p3:0.13000,0.12500,0.12500,1.00000",
+   "display-p3:0.00000,0.00000,0.00000,1.00000"
+  ]
+ },
+ "groups": [
+  {
+   "layers": [
+    {
+     "image-name": "petal1.svg",
+     "name": "petal1",
+     "opacity": 0.86
+    },
+    {
+     "image-name": "petal2.svg",
+     "name": "petal2",
+     "opacity": 0.86
+    },
+    {
+     "image-name": "petal3.svg",
+     "name": "petal3",
+     "opacity": 0.86
+    },
+    {
+     "image-name": "petal4.svg",
+     "name": "petal4",
+     "opacity": 0.86
+    },
+    {
+     "image-name": "petal5.svg",
+     "name": "petal5",
+     "opacity": 0.86
+    },
+    {
+     "image-name": "petal6.svg",
+     "name": "petal6",
+     "opacity": 0.86
+    },
+    {
+     "image-name": "petal7.svg",
+     "name": "petal7",
+     "opacity": 0.86
+    },
+    {
+     "image-name": "petal8.svg",
+     "name": "petal8",
+     "opacity": 0.86
+    },
+    {
+     "image-name": "petal9.svg",
+     "name": "petal9",
+     "opacity": 0.86
+    },
+    {
+     "image-name": "petal10.svg",
+     "name": "petal10",
+     "opacity": 0.86
+    }
+   ],
+   "shadow": {
+    "kind": "neutral",
+    "opacity": 0.25
+   },
+   "translucency": {
+    "enabled": false,
+    "value": 0.3
+   }
+  }
+ ],
+ "supported-platforms": {
+  "squares": [
+   "macOS"
+  ]
+ }
+}

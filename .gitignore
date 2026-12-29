@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Built by build.sh and dmg.sh
+Padjust.app/
+dist/
+*.dmg
+*.zip
+
+# Local settings and signing
+*.plist
+*.p12
+*.cer
+*.mobileprovision
+.env*
+
+# Editors and tools
+.claude/
+.vscode/
+.idea/
+.swiftpm/
+.build/
+DerivedData/
+xcuserdata/
+
+# Private notes and old test pictures
+/launch/
+/panel-preview.png
